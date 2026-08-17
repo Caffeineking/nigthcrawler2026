@@ -18,8 +18,8 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
   const city = getCityBySlug(params.slug);
   if (!city) return {};
   return {
-    title: `${city.name}, ${city.state} — Nightlife`,
-    description: `${city.tagline}. Live bars, clubs, late-night eats and live music in ${city.name}.`
+    title: `${city.name}, ${city.state} · Nightlife tonight`,
+    description: `${city.tagline}. Bars, clubs, late night eats, and live music in ${city.name} right now.`
   };
 }
 

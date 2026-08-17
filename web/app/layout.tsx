@@ -13,16 +13,16 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://nightcrawler.app'),
   title: {
-    default: 'Night Crawler — Nightlife, Live',
+    default: 'Night Crawler · Nightlife, live.',
     template: '%s · Night Crawler'
   },
   description:
-    "Night Crawler shows you where the city's actually going out tonight — the bars that are packed, the kitchens still open, the spots your friends haven't heard of yet.",
+    "Find the bar that's packed, the kitchen still open, the spot your friends haven't been to yet. Pick a city. See it tonight.",
   applicationName: 'Night Crawler',
   keywords: ['nightlife', 'bars', 'clubs', 'late night eats', 'live music', 'nightclubs near me'],
   openGraph: {
-    title: 'Night Crawler — Nightlife, Live',
-    description: "Discover bars, clubs, and late-night eats across America's best nightlife cities.",
+    title: 'Night Crawler · Nightlife, live.',
+    description: 'Bars, clubs, and late night eats in the cities that stay up.',
     type: 'website'
   }
 };

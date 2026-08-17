@@ -52,16 +52,16 @@ web/
 
 Colors, fonts, animations live in `tailwind.config.ts`. Palette:
 
-- `ink-*`      — dark background surface tones
-- `neon-amber` — headline glow
-- `neon-copper` — primary accent
-- `neon-mint` — "live" / "open now" signal
-- `neon-rose` — closed / hot
-- `neon-violet` — club energy
+- `ink-*`      - dark background surface tones
+- `neon-amber` - headline glow
+- `neon-copper` - primary accent
+- `neon-mint` - "live" / "open now" signal
+- `neon-rose` - closed / hot
+- `neon-violet` - club energy
 
 ## Deployment
 
-Vercel is the natural fit — `vercel deploy` from this directory.
+Vercel is the natural fit - `vercel deploy` from this directory.
 Set `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` as an env var in your Vercel project.
 
 ## Security note

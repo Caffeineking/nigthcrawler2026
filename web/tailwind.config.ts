@@ -6,7 +6,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Night Crawler palette — dark, warm, alive
+        // Night Crawler palette - dark, warm, alive
         ink: {
           950: '#0a0d14',
           900: '#111624',

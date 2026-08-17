@@ -8,7 +8,7 @@ export default function Footer() {
         <div>
           <div className="font-display text-2xl font-bold tracking-tight text-white">Night Crawler</div>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted">
-            Discover bars, clubs, and late-night eats across America's best nightlife cities.
+            Bars, clubs, and late night eats in the cities that stay up.
             Real venues, real hours, real vibe.
           </p>
         </div>
@@ -16,8 +16,8 @@ export default function Footer() {
         <div id="about">
           <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-neon-copper">About</h3>
           <p className="text-sm leading-relaxed text-muted">
-            Yelp is a review site. Google Maps is a navigation tool. Night Crawler is what you open
-            at 10pm when the plan is falling apart and you need to find the next spot — fast.
+            Yelp is a review site. Google Maps is a navigation tool.
+            Night Crawler is what you open at 10pm when the plan falls apart and you need the next move.
           </p>
         </div>
 

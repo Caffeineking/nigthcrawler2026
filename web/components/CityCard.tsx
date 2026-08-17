@@ -3,11 +3,20 @@ import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import type { City } from '@/lib/types';
 
-export default function CityCard({ city, priority = false }: { city: City; priority?: boolean }) {
+export default function CityCard({
+  city,
+  priority = false,
+  index = 0
+}: {
+  city: City;
+  priority?: boolean;
+  index?: number;
+}) {
   return (
     <Link
       href={`/city/${city.slug}`}
-      className="nc-card group block h-full"
+      className="nc-card group block h-full animate-fade-up"
+      style={{ animationDelay: `${Math.min(index, 8) * 60}ms` }}
       aria-label={`Explore nightlife in ${city.name}, ${city.state}`}
     >
       <div className="relative aspect-[4/3] w-full overflow-hidden">

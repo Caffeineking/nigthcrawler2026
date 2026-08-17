@@ -22,8 +22,8 @@ export default function Hero() {
           </h1>
 
           <p className="mt-6 text-lg leading-relaxed text-muted sm:text-xl animate-fade-up">
-            The bars that are packed, the kitchens still open, the spots your friends haven't heard of yet.
-            Pick a city — see it live.
+            Find the bar that's packed, the kitchen still open, the spot your friends haven't been to yet.
+            Pick a city. See it tonight.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4 animate-fade-up">
@@ -31,7 +31,7 @@ export default function Hero() {
               href="#cities"
               className="group inline-flex items-center gap-2 rounded-full bg-neon-copper px-6 py-3 text-sm font-semibold text-ink-950 shadow-glow transition-all hover:bg-neon-amber hover:scale-105"
             >
-              Explore cities
+              Pick a city
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
             <Link

@@ -20,7 +20,7 @@ export default function CityGrid() {
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {featured.map((city, i) => (
-          <CityCard key={city.slug} city={city} priority={i < 4} />
+          <CityCard key={city.slug} city={city} priority={i < 4} index={i} />
         ))}
       </div>
 
@@ -34,8 +34,8 @@ export default function CityGrid() {
       </div>
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        {rest.map((city) => (
-          <CityCard key={city.slug} city={city} />
+        {rest.map((city, i) => (
+          <CityCard key={city.slug} city={city} index={i} />
         ))}
       </div>
     </section>

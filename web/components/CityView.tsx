@@ -13,7 +13,7 @@ export default function CityView({ city }: { city: City }) {
       <div className="mb-6 flex flex-wrap items-center gap-3">
         <FilterBar value={category} onChange={setCategory} />
         <div className="ml-auto text-xs text-muted">
-          Live nightlife within 3km of downtown
+          Live venues within 3km of downtown
         </div>
       </div>
       <CityMap city={city} category={category} />
