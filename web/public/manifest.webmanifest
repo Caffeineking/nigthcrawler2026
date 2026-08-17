@@ -1,0 +1,11 @@
+{
+  "name": "Night Crawler",
+  "short_name": "NightCrawler",
+  "description": "Nightlife, live. Discover bars, clubs, and late-night eats across America's best nightlife cities.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0d14",
+  "theme_color": "#0a0d14",
+  "icons": []
+}

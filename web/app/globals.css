@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+html,
+body {
+  @apply bg-ink-950 text-white antialiased;
+  min-height: 100%;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(213, 149, 99, 0.12), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(139, 109, 216, 0.10), transparent 60%);
+  background-attachment: fixed;
+}
+
+/* Selection */
+::selection {
+  background: rgba(243, 209, 156, 0.35);
+  color: white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(213, 149, 99, 0.25);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(213, 149, 99, 0.45);
+}
+
+/* Utility: subtle glow on the moon icon */
+.moon-glow {
+  filter: drop-shadow(0 0 12px rgba(243, 209, 156, 0.5));
+}
+
+/* Reusable card */
+.nc-card {
+  @apply relative overflow-hidden rounded-2xl border border-ink-700/60 bg-ink-900/70 backdrop-blur-sm shadow-card transition-all duration-300;
+}
+.nc-card:hover {
+  @apply border-neon-copper/50 shadow-glow -translate-y-0.5;
+}
